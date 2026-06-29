@@ -1,0 +1,592 @@
+# trades.txt – Mini Stock Exchange Trade Log
+# Managed by the IPC Logger process (logger.c)
+# Each line: [YYYY-MM-DD HH:MM:SS] EVENT
+[2026-04-25 16:29:52] LOGIN: user=alice role=trader ip=127.0.0.1
+[2026-04-25 16:29:58] [NEWS] TECHCORP launches next-gen AI chip! Shares surging.
+[2026-04-25 16:30:28] [NEWS] TECHCORP CEO steps down. Interim CEO appointed.
+[2026-04-25 16:30:58] [NEWS] AUTOX unveils new electric vehicle lineup.
+[2026-04-25 16:31:28] [NEWS] TECHCORP launches next-gen AI chip! Shares surging.
+[2026-04-25 16:31:58] [NEWS] AUTOX recalls 10,000 units — investors cautious.
+[2026-04-25 16:32:28] [NEWS] AUTOX recalls 10,000 units — investors cautious.
+[2026-04-25 16:49:32] [NEWS] FOODCO partners with major supermarket chain.
+[2026-04-25 17:37:40] [NEWS] TECHCORP faces regulatory scrutiny over data practices.
+[2026-04-25 17:38:10] [NEWS] Global interest rates hold steady — markets stable.
+[2026-04-25 17:38:40] [NEWS] Global interest rates hold steady — markets stable.
+[2026-04-25 17:40:42] [NEWS] AUTOX recalls 10,000 units — investors cautious.
+[2026-04-25 17:41:00] LOGOUT: user=alice
+[2026-04-25 17:41:12] [NEWS] AUTOX recalls 10,000 units — investors cautious.
+[2026-04-25 17:41:42] [NEWS] TECHCORP launches next-gen AI chip! Shares surging.
+[2026-04-25 17:42:12] [NEWS] TECHCORP launches next-gen AI chip! Shares surging.
+[2026-04-25 17:42:42] [NEWS] AUTOX wins government EV subsidy contract.
+[2026-04-25 17:43:12] [NEWS] AUTOX unveils new electric vehicle lineup.
+[2026-04-25 17:43:42] [NEWS] AUTOX wins government EV subsidy contract.
+[2026-04-25 17:44:12] [NEWS] AUTOX unveils new electric vehicle lineup.
+[2026-04-25 17:44:42] [NEWS] AUTOX recalls 10,000 units — investors cautious.
+[2026-04-25 17:45:12] [NEWS] TECHCORP CEO steps down. Interim CEO appointed.
+[2026-04-25 17:45:42] [NEWS] FOODCO expands to 15 new markets this quarter.
+[2026-04-25 17:46:12] [NEWS] AUTOX wins government EV subsidy contract.
+[2026-04-25 17:46:42] [NEWS] AUTOX unveils new electric vehicle lineup.
+[2026-04-25 17:47:12] [NEWS] FOODCO reports bumper harvest season. Analysts bullish.
+[2026-04-25 17:47:42] [NEWS] FOODCO reports bumper harvest season. Analysts bullish.
+[2026-04-25 17:48:12] [NEWS] TECHCORP launches next-gen AI chip! Shares surging.
+[2026-04-25 17:48:52] [NEWS] FOODCO partners with major supermarket chain.
+[2026-04-25 17:49:22] [NEWS] AUTOX unveils new electric vehicle lineup.
+[2026-04-25 17:49:52] [NEWS] AUTOX recalls 10,000 units — investors cautious.
+[2026-04-25 17:50:20] LOGIN: user=alice role=trader ip=127.0.0.1
+[2026-04-25 17:50:22] [NEWS] FOODCO partners with major supermarket chain.
+[2026-04-25 17:50:52] [NEWS] FOODCO reports bumper harvest season. Analysts bullish.
+[2026-04-25 17:51:02] LOGIN: user=bob role=trader ip=127.0.0.1
+[2026-04-25 17:51:22] [NEWS] FOODCO expands to 15 new markets this quarter.
+[2026-04-25 17:51:37] BUY ORDER: trader=bob stock=TECHCORP qty=5 price=100.00 order_id=1
+[2026-04-25 17:51:52] [NEWS] TECHCORP launches next-gen AI chip! Shares surging.
+[2026-04-25 17:52:17] BUY ORDER: trader=bob stock=TECHCORP qty=5 price=100.00 order_id=2
+[2026-04-25 17:52:22] [NEWS] TECHCORP CEO steps down. Interim CEO appointed.
+[2026-04-25 17:52:52] [NEWS] Global interest rates hold steady — markets stable.
+[2026-04-25 17:53:22] [NEWS] TECHCORP CEO steps down. Interim CEO appointed.
+[2026-04-25 17:53:52] [NEWS] TECHCORP launches next-gen AI chip! Shares surging.
+[2026-04-25 17:54:22] [NEWS] AUTOX unveils new electric vehicle lineup.
+[2026-04-25 17:54:52] [NEWS] TECHCORP launches next-gen AI chip! Shares surging.
+[2026-04-25 17:55:22] [NEWS] TECHCORP CEO steps down. Interim CEO appointed.
+[2026-04-25 17:55:52] [NEWS] Global interest rates hold steady — markets stable.
+[2026-04-25 17:56:22] [NEWS] AUTOX recalls 10,000 units — investors cautious.
+[2026-04-25 17:56:52] [NEWS] FOODCO reports bumper harvest season. Analysts bullish.
+[2026-04-25 17:56:57] BUY ORDER: trader=bob stock=TECHCORP qty=5 price=100.00 order_id=3
+[2026-04-25 17:57:22] [NEWS] Global interest rates hold steady — markets stable.
+[2026-04-25 17:57:52] [NEWS] TECHCORP launches next-gen AI chip! Shares surging.
+[2026-04-25 17:58:22] [NEWS] TECHCORP faces regulatory scrutiny over data practices.
+[2026-04-25 17:58:52] [NEWS] TECHCORP CEO steps down. Interim CEO appointed.
+[2026-04-25 18:29:52] [NEWS] FOODCO partners with major supermarket chain.
+[2026-04-25 19:18:52] [NEWS] AUTOX unveils new electric vehicle lineup.
+[2026-04-25 20:32:17] [NEWS] FOODCO expands to 15 new markets this quarter.
+[2026-04-25 20:34:02] [NEWS] AUTOX wins government EV subsidy contract.
+[2026-04-25 20:34:32] [NEWS] FOODCO expands to 15 new markets this quarter.
+[2026-04-25 20:35:02] [NEWS] FOODCO partners with major supermarket chain.
+[2026-04-25 20:35:32] [NEWS] Global interest rates hold steady — markets stable.
+[2026-04-25 20:36:02] [NEWS] AUTOX wins government EV subsidy contract.
+[2026-04-25 20:36:32] [NEWS] TECHCORP launches next-gen AI chip! Shares surging.
+[2026-04-25 20:37:02] [NEWS] FOODCO expands to 15 new markets this quarter.
+[2026-04-25 20:37:32] [NEWS] AUTOX unveils new electric vehicle lineup.
+[2026-04-25 20:38:02] [NEWS] TECHCORP faces regulatory scrutiny over data practices.
+[2026-04-25 20:38:32] [NEWS] TECHCORP launches next-gen AI chip! Shares surging.
+[2026-04-25 20:38:47] BUY ORDER: trader=alice stock=TECHCORP qty=5 price=100.00 order_id=4
+[2026-04-25 20:39:02] [NEWS] Global interest rates hold steady — markets stable.
+[2026-04-25 20:39:32] [NEWS] FOODCO partners with major supermarket chain.
+[2026-04-25 20:40:02] [NEWS] Global interest rates hold steady — markets stable.
+[2026-04-25 20:40:32] [NEWS] Global interest rates hold steady — markets stable.
+[2026-04-25 20:40:47] BUY ORDER: trader=bob stock=TECHCORP qty=5 price=90.00 order_id=5
+[2026-04-25 20:41:02] [NEWS] TECHCORP faces regulatory scrutiny over data practices.
+[2026-04-25 20:53:56] [NEWS] Global interest rates hold steady — markets stable.
+[2026-04-25 20:53:56] LOGIN: user=alice role=trader ip=127.0.0.1
+[2026-04-25 20:54:07] BUY ORDER: trader=alice stock=TECHCORP qty=5 price=100.00 order_id=1
+[2026-04-25 20:54:26] [NEWS] FOODCO reports bumper harvest season. Analysts bullish.
+[2026-04-25 20:54:28] LOGIN: user=bob role=trader ip=127.0.0.1
+[2026-04-25 20:54:56] [NEWS] TECHCORP launches next-gen AI chip! Shares surging.
+[2026-04-25 20:55:06] [TRADE] alice <-> bob | TECHCORP x5 @ 95.00 | Buyer wallet: 9525.00 | Seller wallet: 10475.00
+
+[2026-04-25 20:55:06] SELL ORDER: trader=bob stock=TECHCORP qty=5 price=95.00 order_id=2
+[2026-04-25 20:55:26] [NEWS] Global interest rates hold steady — markets stable.
+[2026-04-25 20:55:56] [NEWS] AUTOX wins government EV subsidy contract.
+[2026-04-25 20:56:26] [NEWS] AUTOX recalls 10,000 units — investors cautious.
+[2026-04-25 20:56:56] [NEWS] AUTOX recalls 10,000 units — investors cautious.
+[2026-04-25 20:57:26] [NEWS] TECHCORP faces regulatory scrutiny over data practices.
+[2026-04-25 20:57:56] [NEWS] TECHCORP CEO steps down. Interim CEO appointed.
+[2026-04-25 20:58:26] [NEWS] TECHCORP launches next-gen AI chip! Shares surging.
+[2026-04-25 20:58:56] [NEWS] TECHCORP CEO steps down. Interim CEO appointed.
+[2026-04-25 20:59:26] [NEWS] Global interest rates hold steady — markets stable.
+[2026-04-25 20:59:56] [NEWS] AUTOX wins government EV subsidy contract.
+[2026-04-25 21:00:26] [NEWS] TECHCORP CEO steps down. Interim CEO appointed.
+[2026-04-25 21:00:56] [NEWS] TECHCORP faces regulatory scrutiny over data practices.
+[2026-04-25 21:01:26] [NEWS] TECHCORP faces regulatory scrutiny over data practices.
+[2026-04-25 21:01:56] [NEWS] AUTOX recalls 10,000 units — investors cautious.
+[2026-04-25 21:02:26] [NEWS] TECHCORP launches next-gen AI chip! Shares surging.
+[2026-04-25 21:02:56] [NEWS] FOODCO reports bumper harvest season. Analysts bullish.
+[2026-04-25 21:03:26] [NEWS] TECHCORP launches next-gen AI chip! Shares surging.
+[2026-04-25 21:03:56] [NEWS] FOODCO expands to 15 new markets this quarter.
+[2026-04-25 21:04:26] [NEWS] AUTOX unveils new electric vehicle lineup.
+[2026-04-25 21:04:56] [NEWS] FOODCO partners with major supermarket chain.
+[2026-04-25 21:05:26] [NEWS] AUTOX recalls 10,000 units — investors cautious.
+[2026-04-25 21:05:56] [NEWS] FOODCO expands to 15 new markets this quarter.
+[2026-04-25 21:06:26] [NEWS] AUTOX wins government EV subsidy contract.
+[2026-04-25 21:06:56] [NEWS] TECHCORP launches next-gen AI chip! Shares surging.
+[2026-04-25 21:07:26] [NEWS] FOODCO reports bumper harvest season. Analysts bullish.
+[2026-04-25 21:07:56] [NEWS] TECHCORP faces regulatory scrutiny over data practices.
+[2026-04-25 21:08:26] [NEWS] FOODCO partners with major supermarket chain.
+[2026-04-25 21:08:56] [NEWS] AUTOX wins government EV subsidy contract.
+[2026-04-25 21:09:26] [NEWS] FOODCO partners with major supermarket chain.
+[2026-04-25 21:09:56] [NEWS] TECHCORP faces regulatory scrutiny over data practices.
+[2026-04-25 21:10:26] [NEWS] AUTOX unveils new electric vehicle lineup.
+[2026-04-25 21:10:56] [NEWS] AUTOX recalls 10,000 units — investors cautious.
+[2026-04-25 21:11:26] [NEWS] AUTOX recalls 10,000 units — investors cautious.
+[2026-04-25 21:11:56] [NEWS] TECHCORP CEO steps down. Interim CEO appointed.
+[2026-04-25 21:12:26] [NEWS] AUTOX wins government EV subsidy contract.
+[2026-04-25 21:12:56] [NEWS] FOODCO reports bumper harvest season. Analysts bullish.
+[2026-04-25 21:13:26] [NEWS] AUTOX recalls 10,000 units — investors cautious.
+[2026-04-25 21:13:56] [NEWS] FOODCO expands to 15 new markets this quarter.
+[2026-04-25 21:14:26] [NEWS] TECHCORP CEO steps down. Interim CEO appointed.
+[2026-04-25 21:14:56] [NEWS] TECHCORP faces regulatory scrutiny over data practices.
+[2026-04-25 21:15:26] [NEWS] AUTOX wins government EV subsidy contract.
+[2026-04-25 21:15:56] [NEWS] TECHCORP CEO steps down. Interim CEO appointed.
+[2026-04-25 21:16:26] [NEWS] FOODCO reports bumper harvest season. Analysts bullish.
+[2026-04-25 21:16:56] [NEWS] AUTOX recalls 10,000 units — investors cautious.
+[2026-04-25 21:17:26] [NEWS] FOODCO reports bumper harvest season. Analysts bullish.
+[2026-04-25 21:17:56] [NEWS] FOODCO partners with major supermarket chain.
+[2026-04-25 21:18:26] [NEWS] TECHCORP CEO steps down. Interim CEO appointed.
+[2026-04-25 21:18:56] [NEWS] TECHCORP faces regulatory scrutiny over data practices.
+[2026-04-25 21:19:26] [NEWS] FOODCO reports bumper harvest season. Analysts bullish.
+[2026-04-25 21:19:56] [NEWS] TECHCORP CEO steps down. Interim CEO appointed.
+[2026-04-25 21:20:26] [NEWS] FOODCO reports bumper harvest season. Analysts bullish.
+[2026-04-25 21:20:56] [NEWS] FOODCO partners with major supermarket chain.
+[2026-04-25 21:21:26] [NEWS] TECHCORP faces regulatory scrutiny over data practices.
+[2026-04-25 21:21:56] [NEWS] TECHCORP CEO steps down. Interim CEO appointed.
+[2026-04-25 21:22:26] [NEWS] Global interest rates hold steady — markets stable.
+[2026-04-25 21:22:56] [NEWS] AUTOX unveils new electric vehicle lineup.
+[2026-04-25 21:23:26] [NEWS] FOODCO partners with major supermarket chain.
+[2026-04-25 21:23:56] [NEWS] Global interest rates hold steady — markets stable.
+[2026-04-25 21:24:26] [NEWS] TECHCORP CEO steps down. Interim CEO appointed.
+[2026-04-25 21:24:56] [NEWS] FOODCO expands to 15 new markets this quarter.
+[2026-04-25 21:25:26] [NEWS] Global interest rates hold steady — markets stable.
+[2026-04-25 21:25:56] [NEWS] FOODCO partners with major supermarket chain.
+[2026-04-25 21:26:26] [NEWS] TECHCORP faces regulatory scrutiny over data practices.
+[2026-04-25 21:26:56] [NEWS] AUTOX wins government EV subsidy contract.
+[2026-04-25 21:27:26] [NEWS] TECHCORP launches next-gen AI chip! Shares surging.
+[2026-04-25 21:27:56] [NEWS] TECHCORP faces regulatory scrutiny over data practices.
+[2026-04-25 21:28:26] [NEWS] AUTOX unveils new electric vehicle lineup.
+[2026-04-25 21:28:56] [NEWS] FOODCO expands to 15 new markets this quarter.
+[2026-04-25 21:29:26] [NEWS] TECHCORP launches next-gen AI chip! Shares surging.
+[2026-04-25 21:29:56] [NEWS] FOODCO reports bumper harvest season. Analysts bullish.
+[2026-04-25 21:30:26] [NEWS] TECHCORP launches next-gen AI chip! Shares surging.
+[2026-04-25 21:30:56] [NEWS] FOODCO partners with major supermarket chain.
+[2026-04-25 21:31:26] [NEWS] FOODCO expands to 15 new markets this quarter.
+[2026-04-25 21:31:56] [NEWS] TECHCORP faces regulatory scrutiny over data practices.
+[2026-04-25 21:32:26] [NEWS] Global interest rates hold steady — markets stable.
+[2026-04-25 21:32:56] [NEWS] Global interest rates hold steady — markets stable.
+[2026-04-25 21:33:26] [NEWS] TECHCORP launches next-gen AI chip! Shares surging.
+[2026-04-25 21:33:56] [NEWS] TECHCORP launches next-gen AI chip! Shares surging.
+[2026-04-25 21:34:26] [NEWS] AUTOX wins government EV subsidy contract.
+[2026-04-25 21:34:56] [NEWS] AUTOX recalls 10,000 units — investors cautious.
+[2026-04-25 21:35:26] [NEWS] FOODCO expands to 15 new markets this quarter.
+[2026-04-25 21:35:56] [NEWS] AUTOX recalls 10,000 units — investors cautious.
+[2026-04-25 21:36:26] [NEWS] AUTOX recalls 10,000 units — investors cautious.
+[2026-04-25 21:36:56] [NEWS] FOODCO reports bumper harvest season. Analysts bullish.
+[2026-04-25 21:37:26] [NEWS] Global interest rates hold steady — markets stable.
+[2026-04-25 21:37:56] [NEWS] FOODCO expands to 15 new markets this quarter.
+[2026-04-25 21:38:26] [NEWS] Global interest rates hold steady — markets stable.
+[2026-04-25 21:38:56] [NEWS] TECHCORP faces regulatory scrutiny over data practices.
+[2026-04-25 21:39:26] [NEWS] FOODCO reports bumper harvest season. Analysts bullish.
+[2026-04-25 21:39:56] [NEWS] TECHCORP launches next-gen AI chip! Shares surging.
+[2026-04-25 21:40:26] [NEWS] TECHCORP CEO steps down. Interim CEO appointed.
+[2026-04-25 21:40:56] [NEWS] AUTOX wins government EV subsidy contract.
+[2026-04-25 21:41:26] [NEWS] AUTOX unveils new electric vehicle lineup.
+[2026-04-25 21:41:56] [NEWS] TECHCORP faces regulatory scrutiny over data practices.
+[2026-04-25 21:42:26] [NEWS] FOODCO partners with major supermarket chain.
+[2026-04-25 21:42:56] [NEWS] AUTOX wins government EV subsidy contract.
+[2026-04-25 21:43:26] [NEWS] Global interest rates hold steady — markets stable.
+[2026-04-25 21:43:56] [NEWS] TECHCORP faces regulatory scrutiny over data practices.
+[2026-04-25 21:44:26] [NEWS] TECHCORP launches next-gen AI chip! Shares surging.
+[2026-04-25 21:44:56] [NEWS] FOODCO reports bumper harvest season. Analysts bullish.
+[2026-04-25 21:45:26] [NEWS] FOODCO partners with major supermarket chain.
+[2026-04-25 21:45:56] [NEWS] TECHCORP launches next-gen AI chip! Shares surging.
+[2026-04-25 21:46:26] [NEWS] FOODCO partners with major supermarket chain.
+[2026-04-25 21:46:56] [NEWS] TECHCORP CEO steps down. Interim CEO appointed.
+[2026-04-25 21:47:26] [NEWS] Global interest rates hold steady — markets stable.
+[2026-04-25 21:47:56] [NEWS] FOODCO expands to 15 new markets this quarter.
+[2026-04-25 21:48:26] [NEWS] AUTOX unveils new electric vehicle lineup.
+[2026-04-25 21:48:56] [NEWS] AUTOX unveils new electric vehicle lineup.
+[2026-04-25 21:49:26] [NEWS] AUTOX unveils new electric vehicle lineup.
+[2026-04-25 21:49:56] [NEWS] TECHCORP launches next-gen AI chip! Shares surging.
+[2026-04-25 21:50:26] [NEWS] TECHCORP launches next-gen AI chip! Shares surging.
+[2026-04-25 21:50:56] [NEWS] TECHCORP CEO steps down. Interim CEO appointed.
+[2026-04-25 21:51:26] [NEWS] Global interest rates hold steady — markets stable.
+[2026-04-25 21:51:56] [NEWS] FOODCO expands to 15 new markets this quarter.
+[2026-04-25 21:52:26] [NEWS] FOODCO partners with major supermarket chain.
+[2026-04-25 21:52:56] [NEWS] AUTOX unveils new electric vehicle lineup.
+[2026-04-25 21:53:26] [NEWS] Global interest rates hold steady — markets stable.
+[2026-04-25 21:53:56] [NEWS] Global interest rates hold steady — markets stable.
+[2026-04-25 21:54:26] [NEWS] AUTOX recalls 10,000 units — investors cautious.
+[2026-04-25 21:54:56] [NEWS] TECHCORP launches next-gen AI chip! Shares surging.
+[2026-04-25 21:55:26] [NEWS] AUTOX unveils new electric vehicle lineup.
+[2026-04-25 21:55:56] [NEWS] FOODCO expands to 15 new markets this quarter.
+[2026-04-25 22:04:59] [NEWS] TECHCORP CEO steps down. Interim CEO appointed.
+[2026-04-25 22:05:29] [NEWS] Global interest rates hold steady — markets stable.
+[2026-04-25 22:05:59] [NEWS] AUTOX wins government EV subsidy contract.
+[2026-04-25 22:06:29] [NEWS] FOODCO expands to 15 new markets this quarter.
+[2026-04-25 22:06:59] [NEWS] AUTOX wins government EV subsidy contract.
+[2026-04-25 22:07:29] [NEWS] FOODCO partners with major supermarket chain.
+[2026-04-25 22:07:59] [NEWS] FOODCO reports bumper harvest season. Analysts bullish.
+[2026-04-25 22:08:29] [NEWS] TECHCORP CEO steps down. Interim CEO appointed.
+[2026-04-25 22:08:59] [NEWS] AUTOX wins government EV subsidy contract.
+[2026-04-25 22:09:29] [NEWS] Global interest rates hold steady — markets stable.
+[2026-04-25 22:09:59] [NEWS] AUTOX recalls 10,000 units — investors cautious.
+[2026-04-25 22:10:29] [NEWS] AUTOX wins government EV subsidy contract.
+[2026-04-25 22:10:59] [NEWS] TECHCORP CEO steps down. Interim CEO appointed.
+[2026-04-25 22:11:29] [NEWS] TECHCORP faces regulatory scrutiny over data practices.
+[2026-04-25 22:11:59] [NEWS] FOODCO partners with major supermarket chain.
+[2026-04-25 22:12:29] [NEWS] TECHCORP faces regulatory scrutiny over data practices.
+[2026-04-25 22:12:59] [NEWS] FOODCO expands to 15 new markets this quarter.
+[2026-04-25 22:13:29] [NEWS] TECHCORP launches next-gen AI chip! Shares surging.
+[2026-04-25 22:13:59] [NEWS] TECHCORP CEO steps down. Interim CEO appointed.
+[2026-04-25 22:14:29] [NEWS] AUTOX recalls 10,000 units — investors cautious.
+[2026-04-25 22:14:59] [NEWS] TECHCORP faces regulatory scrutiny over data practices.
+[2026-04-25 22:15:29] [NEWS] FOODCO partners with major supermarket chain.
+[2026-04-25 22:15:59] [NEWS] Global interest rates hold steady — markets stable.
+[2026-04-25 22:16:29] [NEWS] AUTOX wins government EV subsidy contract.
+[2026-04-25 22:16:59] [NEWS] TECHCORP CEO steps down. Interim CEO appointed.
+[2026-04-25 22:17:29] [NEWS] FOODCO expands to 15 new markets this quarter.
+[2026-04-25 22:17:59] [NEWS] AUTOX recalls 10,000 units — investors cautious.
+[2026-04-25 22:18:29] [NEWS] Global interest rates hold steady — markets stable.
+[2026-04-25 22:36:09] [NEWS] TECHCORP launches next-gen AI chip! Shares surging.
+[2026-04-25 22:49:31] [NEWS] AUTOX unveils new electric vehicle lineup.
+[2026-04-25 22:50:01] [NEWS] AUTOX wins government EV subsidy contract.
+[2026-04-25 22:50:31] [NEWS] AUTOX wins government EV subsidy contract.
+[2026-04-25 22:51:01] [NEWS] FOODCO partners with major supermarket chain.
+[2026-04-25 22:51:31] [NEWS] AUTOX wins government EV subsidy contract.
+[2026-04-25 22:52:01] [NEWS] TECHCORP faces regulatory scrutiny over data practices.
+[2026-04-25 22:52:31] [NEWS] TECHCORP launches next-gen AI chip! Shares surging.
+[2026-04-25 22:53:01] [NEWS] TECHCORP launches next-gen AI chip! Shares surging.
+[2026-04-25 22:53:31] [NEWS] Global interest rates hold steady — markets stable.
+[2026-04-25 22:54:01] [NEWS] TECHCORP launches next-gen AI chip! Shares surging.
+[2026-04-25 22:54:31] [NEWS] TECHCORP CEO steps down. Interim CEO appointed.
+[2026-04-25 22:55:01] [NEWS] TECHCORP CEO steps down. Interim CEO appointed.
+[2026-04-25 22:55:31] [NEWS] FOODCO partners with major supermarket chain.
+[2026-04-25 22:56:01] [NEWS] TECHCORP launches next-gen AI chip! Shares surging.
+[2026-04-25 22:56:31] [NEWS] FOODCO reports bumper harvest season. Analysts bullish.
+[2026-04-25 22:57:01] [NEWS] TECHCORP faces regulatory scrutiny over data practices.
+[2026-04-25 22:57:31] [NEWS] FOODCO partners with major supermarket chain.
+[2026-04-25 22:58:01] [NEWS] AUTOX unveils new electric vehicle lineup.
+[2026-04-25 22:58:31] [NEWS] AUTOX unveils new electric vehicle lineup.
+[2026-04-25 22:59:01] [NEWS] FOODCO reports bumper harvest season. Analysts bullish.
+[2026-04-25 22:59:31] [NEWS] AUTOX unveils new electric vehicle lineup.
+[2026-04-25 23:00:01] [NEWS] TECHCORP CEO steps down. Interim CEO appointed.
+[2026-04-25 23:00:31] [NEWS] AUTOX recalls 10,000 units — investors cautious.
+[2026-04-25 23:01:01] [NEWS] TECHCORP faces regulatory scrutiny over data practices.
+[2026-04-25 23:01:31] [NEWS] TECHCORP faces regulatory scrutiny over data practices.
+[2026-04-25 23:02:01] [NEWS] AUTOX wins government EV subsidy contract.
+[2026-04-25 23:02:31] [NEWS] AUTOX recalls 10,000 units — investors cautious.
+[2026-04-25 23:03:01] [NEWS] FOODCO reports bumper harvest season. Analysts bullish.
+[2026-04-25 23:03:31] [NEWS] FOODCO expands to 15 new markets this quarter.
+[2026-04-25 23:04:01] [NEWS] TECHCORP CEO steps down. Interim CEO appointed.
+[2026-04-25 23:04:31] [NEWS] Global interest rates hold steady — markets stable.
+[2026-04-25 23:05:01] [NEWS] TECHCORP faces regulatory scrutiny over data practices.
+[2026-04-25 23:05:31] [NEWS] FOODCO expands to 15 new markets this quarter.
+[2026-04-25 23:06:01] [NEWS] TECHCORP launches next-gen AI chip! Shares surging.
+[2026-04-25 23:06:31] [NEWS] AUTOX unveils new electric vehicle lineup.
+[2026-04-25 23:07:01] [NEWS] TECHCORP faces regulatory scrutiny over data practices.
+[2026-04-25 23:07:31] [NEWS] AUTOX recalls 10,000 units — investors cautious.
+[2026-04-25 23:08:01] [NEWS] FOODCO reports bumper harvest season. Analysts bullish.
+[2026-04-25 23:08:31] [NEWS] FOODCO expands to 15 new markets this quarter.
+[2026-04-25 23:09:01] [NEWS] AUTOX wins government EV subsidy contract.
+[2026-04-25 23:09:31] [NEWS] AUTOX unveils new electric vehicle lineup.
+[2026-04-25 23:10:01] [NEWS] FOODCO expands to 15 new markets this quarter.
+[2026-04-25 23:10:31] [NEWS] FOODCO reports bumper harvest season. Analysts bullish.
+[2026-04-25 23:11:01] [NEWS] TECHCORP faces regulatory scrutiny over data practices.
+[2026-04-25 23:11:31] [NEWS] FOODCO partners with major supermarket chain.
+[2026-04-25 23:12:01] [NEWS] TECHCORP launches next-gen AI chip! Shares surging.
+[2026-04-25 23:12:31] [NEWS] AUTOX recalls 10,000 units — investors cautious.
+[2026-04-25 23:13:01] [NEWS] FOODCO reports bumper harvest season. Analysts bullish.
+[2026-04-25 23:13:31] [NEWS] FOODCO partners with major supermarket chain.
+[2026-04-25 23:14:01] [NEWS] FOODCO partners with major supermarket chain.
+[2026-04-25 23:14:31] [NEWS] AUTOX recalls 10,000 units — investors cautious.
+[2026-04-25 23:15:01] [NEWS] TECHCORP CEO steps down. Interim CEO appointed.
+[2026-04-25 23:15:31] [NEWS] AUTOX recalls 10,000 units — investors cautious.
+[2026-04-25 23:16:01] [NEWS] AUTOX recalls 10,000 units — investors cautious.
+[2026-04-25 23:16:31] [NEWS] FOODCO reports bumper harvest season. Analysts bullish.
+[2026-04-25 23:17:01] [NEWS] AUTOX wins government EV subsidy contract.
+[2026-04-25 23:17:31] [NEWS] FOODCO reports bumper harvest season. Analysts bullish.
+[2026-04-25 23:18:01] [NEWS] TECHCORP faces regulatory scrutiny over data practices.
+[2026-04-25 23:18:31] [NEWS] TECHCORP CEO steps down. Interim CEO appointed.
+[2026-04-25 23:19:01] [NEWS] FOODCO reports bumper harvest season. Analysts bullish.
+[2026-04-25 23:19:31] [NEWS] FOODCO reports bumper harvest season. Analysts bullish.
+[2026-04-25 23:20:01] [NEWS] FOODCO expands to 15 new markets this quarter.
+[2026-04-25 23:20:31] [NEWS] AUTOX recalls 10,000 units — investors cautious.
+[2026-04-25 23:21:01] [NEWS] TECHCORP CEO steps down. Interim CEO appointed.
+[2026-04-25 23:21:31] [NEWS] AUTOX unveils new electric vehicle lineup.
+[2026-04-25 23:22:01] [NEWS] AUTOX recalls 10,000 units — investors cautious.
+[2026-04-25 23:22:31] [NEWS] FOODCO partners with major supermarket chain.
+[2026-04-25 23:23:01] [NEWS] TECHCORP faces regulatory scrutiny over data practices.
+[2026-04-25 23:23:31] [NEWS] TECHCORP faces regulatory scrutiny over data practices.
+[2026-04-25 23:24:01] [NEWS] FOODCO expands to 15 new markets this quarter.
+[2026-04-25 23:24:31] [NEWS] AUTOX recalls 10,000 units — investors cautious.
+[2026-04-25 23:25:01] [NEWS] TECHCORP faces regulatory scrutiny over data practices.
+[2026-04-25 23:25:31] [NEWS] TECHCORP CEO steps down. Interim CEO appointed.
+[2026-04-25 23:26:01] [NEWS] FOODCO reports bumper harvest season. Analysts bullish.
+[2026-04-25 23:26:31] [NEWS] TECHCORP launches next-gen AI chip! Shares surging.
+[2026-04-25 23:27:01] [NEWS] Global interest rates hold steady — markets stable.
+[2026-04-25 23:27:31] [NEWS] FOODCO partners with major supermarket chain.
+[2026-04-25 23:28:01] [NEWS] AUTOX recalls 10,000 units — investors cautious.
+[2026-04-25 23:28:31] [NEWS] Global interest rates hold steady — markets stable.
+[2026-04-25 23:29:01] [NEWS] TECHCORP launches next-gen AI chip! Shares surging.
+[2026-04-25 23:29:31] [NEWS] Global interest rates hold steady — markets stable.
+[2026-04-25 23:30:01] [NEWS] FOODCO partners with major supermarket chain.
+[2026-04-25 23:30:31] [NEWS] AUTOX recalls 10,000 units — investors cautious.
+[2026-04-25 23:31:01] [NEWS] Global interest rates hold steady — markets stable.
+[2026-04-25 23:31:31] [NEWS] TECHCORP CEO steps down. Interim CEO appointed.
+[2026-04-25 23:32:01] [NEWS] TECHCORP faces regulatory scrutiny over data practices.
+[2026-04-25 23:32:31] [NEWS] FOODCO expands to 15 new markets this quarter.
+[2026-04-25 23:33:01] [NEWS] AUTOX recalls 10,000 units — investors cautious.
+[2026-04-25 23:37:51] [NEWS] FOODCO reports bumper harvest season. Analysts bullish.
+[2026-04-25 23:38:21] [NEWS] AUTOX recalls 10,000 units — investors cautious.
+[2026-04-25 23:38:51] [NEWS] FOODCO partners with major supermarket chain.
+[2026-04-25 23:39:21] [NEWS] AUTOX wins government EV subsidy contract.
+[2026-04-25 23:39:51] [NEWS] AUTOX wins government EV subsidy contract.
+[2026-04-25 23:40:21] [NEWS] FOODCO expands to 15 new markets this quarter.
+[2026-04-25 23:40:51] [NEWS] FOODCO expands to 15 new markets this quarter.
+[2026-04-25 23:41:21] [NEWS] FOODCO expands to 15 new markets this quarter.
+[2026-04-25 23:41:51] [NEWS] AUTOX recalls 10,000 units — investors cautious.
+[2026-04-25 23:42:21] [NEWS] FOODCO expands to 15 new markets this quarter.
+[2026-04-25 23:43:20] LOGIN: user=alice role=trader ip=127.0.0.1
+[2026-04-25 23:43:37] [NEWS] TECHCORP faces regulatory scrutiny over data practices.
+[2026-04-25 23:44:07] [NEWS] TECHCORP CEO steps down. Interim CEO appointed.
+[2026-04-25 23:44:37] [NEWS] AUTOX wins government EV subsidy contract.
+[2026-04-25 23:45:07] [NEWS] FOODCO expands to 15 new markets this quarter.
+[2026-04-25 23:45:24] BUY ORDER: trader=alice stock=TECHCORP qty=5 price=100.00 order_id=1
+[2026-04-25 23:45:35] BUY ORDER: trader=alice stock=FOODCO qty=10 price=80.00 order_id=2
+[2026-04-25 23:45:37] [NEWS] FOODCO reports bumper harvest season. Analysts bullish.
+[2026-04-25 23:45:44] BUY ORDER: trader=alice stock=AUTOX qty=3 price=120.00 order_id=3
+[2026-04-25 23:46:01] LOGIN: user=bob role=trader ip=127.0.0.1
+[2026-04-25 23:46:07] [NEWS] FOODCO expands to 15 new markets this quarter.
+[2026-04-25 23:46:22] [TRADE] alice <-> bob | TECHCORP x5 @ 95.00 | Buyer wallet: 7890.00 | Seller wallet: 10950.00
+
+[2026-04-25 23:46:22] SELL ORDER: trader=bob stock=TECHCORP qty=5 price=95.00 order_id=4
+[2026-04-25 23:46:37] [NEWS] Global interest rates hold steady — markets stable.
+[2026-04-25 23:46:54] [TRADE] alice <-> bob | FOODCO x10 @ 78.00 | Buyer wallet: 7910.00 | Seller wallet: 11730.00
+
+[2026-04-25 23:46:54] SELL ORDER: trader=bob stock=FOODCO qty=10 price=78.00 order_id=5
+[2026-04-25 23:47:06] [TRADE] alice <-> bob | AUTOX x3 @ 115.00 | Buyer wallet: 7925.00 | Seller wallet: 12075.00
+
+[2026-04-25 23:47:06] SELL ORDER: trader=bob stock=AUTOX qty=3 price=115.00 order_id=6
+[2026-04-25 23:47:07] [NEWS] TECHCORP CEO steps down. Interim CEO appointed.
+[2026-04-25 23:47:37] [NEWS] FOODCO partners with major supermarket chain.
+[2026-04-25 23:48:07] [NEWS] TECHCORP CEO steps down. Interim CEO appointed.
+[2026-04-25 23:48:37] [NEWS] AUTOX wins government EV subsidy contract.
+[2026-04-25 23:48:50] LOGIN: user=admin role=admin ip=127.0.0.1
+[2026-04-25 23:49:07] [NEWS] AUTOX recalls 10,000 units — investors cautious.
+[2026-04-25 23:49:30] [NEWS] FOODCO reports bumper harvest season. Analysts bullish.
+[2026-04-25 23:49:37] [NEWS] AUTOX recalls 10,000 units — investors cautious.
+[2026-04-25 23:49:51] ADMIN ACTION: Market paused
+[2026-04-25 23:50:07] [NEWS] AUTOX recalls 10,000 units — investors cautious.
+[2026-04-25 23:50:32] ADMIN ACTION: Market resumed
+[2026-04-25 23:50:37] [NEWS] AUTOX recalls 10,000 units — investors cautious.
+[2026-04-25 23:51:04] BUY ORDER: trader=alice stock=TECHCORP qty=20 price=82.00 order_id=7
+[2026-04-25 23:51:07] [NEWS] FOODCO reports bumper harvest season. Analysts bullish.
+[2026-04-25 23:51:37] [NEWS] TECHCORP faces regulatory scrutiny over data practices.
+[2026-04-25 23:52:07] [NEWS] TECHCORP faces regulatory scrutiny over data practices.
+[2026-04-25 23:52:37] [NEWS] AUTOX unveils new electric vehicle lineup.
+[2026-04-25 23:52:59] BUY ORDER: trader=alice stock=TECHCORP qty=20 price=82.00 order_id=8
+[2026-04-25 23:53:07] [NEWS] TECHCORP launches next-gen AI chip! Shares surging.
+[2026-04-25 23:53:33] BUY ORDER: trader=bob stock=TECHCORP qty=20 price=82.00 order_id=9
+[2026-04-25 23:53:37] [NEWS] TECHCORP CEO steps down. Interim CEO appointed.
+[2026-04-25 23:54:07] [NEWS] AUTOX recalls 10,000 units — investors cautious.
+[2026-04-25 23:54:37] [NEWS] FOODCO reports bumper harvest season. Analysts bullish.
+[2026-04-25 23:55:07] [NEWS] AUTOX wins government EV subsidy contract.
+[2026-04-25 23:55:37] [NEWS] TECHCORP CEO steps down. Interim CEO appointed.
+[2026-04-25 23:56:07] [NEWS] TECHCORP CEO steps down. Interim CEO appointed.
+[2026-04-25 23:56:37] [NEWS] TECHCORP faces regulatory scrutiny over data practices.
+[2026-04-25 23:57:07] [NEWS] FOODCO expands to 15 new markets this quarter.
+[2026-04-25 23:57:37] [NEWS] TECHCORP CEO steps down. Interim CEO appointed.
+[2026-04-25 23:58:07] [NEWS] TECHCORP launches next-gen AI chip! Shares surging.
+[2026-04-25 23:58:37] [NEWS] FOODCO expands to 15 new markets this quarter.
+[2026-04-25 23:59:07] [NEWS] FOODCO reports bumper harvest season. Analysts bullish.
+[2026-04-25 23:59:37] [NEWS] FOODCO partners with major supermarket chain.
+[2026-04-26 00:00:07] [NEWS] TECHCORP CEO steps down. Interim CEO appointed.
+[2026-04-26 00:00:37] [NEWS] FOODCO reports bumper harvest season. Analysts bullish.
+[2026-04-26 00:01:07] [NEWS] AUTOX wins government EV subsidy contract.
+[2026-04-26 00:01:37] [NEWS] FOODCO reports bumper harvest season. Analysts bullish.
+[2026-04-26 00:02:07] [NEWS] TECHCORP launches next-gen AI chip! Shares surging.
+[2026-04-26 00:02:37] [NEWS] TECHCORP faces regulatory scrutiny over data practices.
+[2026-04-26 00:03:07] [NEWS] Global interest rates hold steady — markets stable.
+[2026-04-26 00:03:37] [NEWS] FOODCO partners with major supermarket chain.
+[2026-04-26 00:04:07] [NEWS] TECHCORP launches next-gen AI chip! Shares surging.
+[2026-04-26 00:04:37] [NEWS] AUTOX recalls 10,000 units — investors cautious.
+[2026-04-26 00:05:07] [NEWS] FOODCO reports bumper harvest season. Analysts bullish.
+[2026-04-26 00:05:37] [NEWS] Global interest rates hold steady — markets stable.
+[2026-04-26 00:06:07] [NEWS] Global interest rates hold steady — markets stable.
+[2026-04-26 00:06:37] [NEWS] TECHCORP faces regulatory scrutiny over data practices.
+[2026-04-26 00:07:07] [NEWS] TECHCORP launches next-gen AI chip! Shares surging.
+[2026-04-26 00:07:37] [NEWS] TECHCORP faces regulatory scrutiny over data practices.
+[2026-04-26 00:08:07] [NEWS] TECHCORP faces regulatory scrutiny over data practices.
+[2026-04-26 00:08:37] [NEWS] TECHCORP faces regulatory scrutiny over data practices.
+[2026-04-26 00:09:07] [NEWS] FOODCO partners with major supermarket chain.
+[2026-04-26 00:09:37] [NEWS] AUTOX unveils new electric vehicle lineup.
+[2026-04-26 00:10:07] [NEWS] TECHCORP launches next-gen AI chip! Shares surging.
+[2026-04-26 01:13:43] [NEWS] FOODCO reports bumper harvest season. Analysts bullish.
+[2026-04-26 02:11:16] [NEWS] TECHCORP launches next-gen AI chip! Shares surging.
+[2026-04-26 03:12:19] [NEWS] AUTOX wins government EV subsidy contract.
+[2026-04-26 04:13:18] [NEWS] TECHCORP faces regulatory scrutiny over data practices.
+[2026-04-26 05:14:22] [NEWS] AUTOX wins government EV subsidy contract.
+[2026-04-26 05:37:12] [NEWS] FOODCO partners with major supermarket chain.
+[2026-04-26 06:12:11] [NEWS] FOODCO expands to 15 new markets this quarter.
+[2026-04-26 07:38:30] [NEWS] FOODCO reports bumper harvest season. Analysts bullish.
+[2026-04-26 07:39:00] [NEWS] FOODCO expands to 15 new markets this quarter.
+[2026-04-26 08:56:41] [NEWS] FOODCO expands to 15 new markets this quarter.
+[2026-04-26 10:13:46] [NEWS] TECHCORP faces regulatory scrutiny over data practices.
+[2026-04-26 11:33:59] [NEWS] Global interest rates hold steady — markets stable.
+[2026-04-26 12:43:29] [NEWS] TECHCORP launches next-gen AI chip! Shares surging.
+[2026-04-26 13:44:34] [NEWS] FOODCO reports bumper harvest season. Analysts bullish.
+[2026-04-26 14:40:39] [NEWS] FOODCO partners with major supermarket chain.
+[2026-04-26 15:46:29] [NEWS] Global interest rates hold steady — markets stable.
+[2026-04-26 16:20:51] [NEWS] FOODCO expands to 15 new markets this quarter.
+[2026-04-26 17:39:35] [NEWS] AUTOX wins government EV subsidy contract.
+[2026-04-26 18:21:34] [NEWS] AUTOX recalls 10,000 units — investors cautious.
+[2026-04-26 18:37:32] [NEWS] AUTOX recalls 10,000 units — investors cautious.
+[2026-04-26 19:15:01] [NEWS] AUTOX unveils new electric vehicle lineup.
+[2026-04-26 19:15:31] [NEWS] Global interest rates hold steady — markets stable.
+[2026-04-26 19:16:01] [NEWS] AUTOX unveils new electric vehicle lineup.
+[2026-04-26 19:16:31] [NEWS] TECHCORP launches next-gen AI chip! Shares surging.
+[2026-04-26 19:17:01] [NEWS] AUTOX recalls 10,000 units — investors cautious.
+[2026-04-26 19:17:07] LOGOUT: user=admin
+[2026-04-26 19:17:08] LOGOUT: user=bob
+[2026-04-26 19:17:08] LOGOUT: user=alice
+[2026-04-30 17:21:37] LOGIN: user=alice role=trader ip=127.0.0.1
+[2026-04-30 17:21:48] [NEWS] AUTOX wins government EV subsidy contract.
+[2026-04-30 17:21:55] BUY ORDER: trader=alice stock=TECHCORP qty=5 price=100.00 order_id=1
+[2026-04-30 17:22:04] BUY ORDER: trader=alice stock=FOODCO qty=10 price=80.00 order_id=2
+[2026-04-30 17:22:18] [NEWS] AUTOX wins government EV subsidy contract.
+[2026-04-30 17:22:37] LOGIN: user=bob role=trader ip=127.0.0.1
+[2026-04-30 17:22:48] [NEWS] FOODCO partners with major supermarket chain.
+[2026-04-30 17:22:57] [TRADE] alice <-> bob | TECHCORP x5 @ 95.00 | Buyer wallet: 3370.00 | Seller wallet: 10910.00
+
+[2026-04-30 17:22:57] SELL ORDER: trader=bob stock=TECHCORP qty=5 price=95.00 order_id=3
+[2026-04-30 17:23:18] [NEWS] AUTOX unveils new electric vehicle lineup.
+[2026-04-30 17:23:31] [TRADE] alice <-> bob | FOODCO x10 @ 78.00 | Buyer wallet: 3390.00 | Seller wallet: 11690.00
+
+[2026-04-30 17:23:31] SELL ORDER: trader=bob stock=FOODCO qty=10 price=78.00 order_id=4
+[2026-04-30 17:23:48] [NEWS] FOODCO reports bumper harvest season. Analysts bullish.
+[2026-04-30 17:24:18] [NEWS] FOODCO partners with major supermarket chain.
+[2026-04-30 17:24:46] LOGIN: user=admin role=admin ip=127.0.0.1
+[2026-04-30 17:24:48] [NEWS] AUTOX recalls 10,000 units — investors cautious.
+[2026-04-30 17:24:58] [NEWS] Global interest rates hold steady — markets stable.
+[2026-04-30 17:25:00] ADMIN ACTION: Market paused
+[2026-04-30 17:25:18] [NEWS] TECHCORP faces regulatory scrutiny over data practices.
+[2026-04-30 17:25:35] ADMIN ACTION: Market resumed
+[2026-04-30 17:25:48] [NEWS] FOODCO reports bumper harvest season. Analysts bullish.
+[2026-04-30 17:25:58] BUY ORDER: trader=alice stock=TECHCORP qty=20 price=82.00 order_id=5
+[2026-04-30 17:26:18] [NEWS] TECHCORP faces regulatory scrutiny over data practices.
+[2026-04-30 17:26:44] LOGIN: user=guest role=viewer ip=127.0.0.1
+[2026-04-30 17:26:48] [NEWS] FOODCO expands to 15 new markets this quarter.
+[2026-04-30 17:27:18] [NEWS] TECHCORP faces regulatory scrutiny over data practices.
+[2026-04-30 17:27:22] LOGOUT: user=guest
+[2026-04-30 17:27:48] [NEWS] Global interest rates hold steady — markets stable.
+[2026-04-30 17:35:40] [NEWS] TECHCORP faces regulatory scrutiny over data practices.
+[2026-04-30 17:36:10] [NEWS] FOODCO expands to 15 new markets this quarter.
+[2026-04-30 17:36:40] [NEWS] FOODCO partners with major supermarket chain.
+[2026-04-30 17:37:10] [NEWS] FOODCO reports bumper harvest season. Analysts bullish.
+[2026-04-30 17:37:40] [NEWS] TECHCORP faces regulatory scrutiny over data practices.
+[2026-04-30 17:38:10] [NEWS] FOODCO reports bumper harvest season. Analysts bullish.
+[2026-04-30 17:38:40] [NEWS] TECHCORP launches next-gen AI chip! Shares surging.
+[2026-04-30 17:39:10] [NEWS] TECHCORP CEO steps down. Interim CEO appointed.
+[2026-04-30 17:39:40] [NEWS] FOODCO expands to 15 new markets this quarter.
+[2026-04-30 17:40:10] [NEWS] TECHCORP launches next-gen AI chip! Shares surging.
+[2026-04-30 17:40:40] [NEWS] TECHCORP launches next-gen AI chip! Shares surging.
+[2026-04-30 17:41:10] [NEWS] TECHCORP launches next-gen AI chip! Shares surging.
+[2026-04-30 17:41:40] [NEWS] TECHCORP launches next-gen AI chip! Shares surging.
+[2026-04-30 17:42:10] [NEWS] TECHCORP CEO steps down. Interim CEO appointed.
+[2026-04-30 17:43:27] [NEWS] FOODCO reports bumper harvest season. Analysts bullish.
+[2026-04-30 17:43:57] [NEWS] AUTOX unveils new electric vehicle lineup.
+[2026-04-30 17:44:27] [NEWS] AUTOX unveils new electric vehicle lineup.
+[2026-04-30 17:44:57] [NEWS] FOODCO partners with major supermarket chain.
+[2026-04-30 17:45:27] [NEWS] Global interest rates hold steady — markets stable.
+[2026-04-30 17:45:57] [NEWS] FOODCO partners with major supermarket chain.
+[2026-04-30 17:46:27] [NEWS] TECHCORP launches next-gen AI chip! Shares surging.
+[2026-04-30 17:46:57] [NEWS] Global interest rates hold steady — markets stable.
+[2026-04-30 17:47:27] [NEWS] TECHCORP CEO steps down. Interim CEO appointed.
+[2026-04-30 17:47:57] [NEWS] TECHCORP faces regulatory scrutiny over data practices.
+[2026-04-30 17:48:27] [NEWS] FOODCO reports bumper harvest season. Analysts bullish.
+[2026-04-30 17:48:57] [NEWS] Global interest rates hold steady — markets stable.
+[2026-04-30 17:49:27] [NEWS] FOODCO partners with major supermarket chain.
+[2026-04-30 17:49:57] [NEWS] AUTOX recalls 10,000 units — investors cautious.
+[2026-04-30 17:50:27] [NEWS] Global interest rates hold steady — markets stable.
+[2026-04-30 17:50:57] [NEWS] TECHCORP CEO steps down. Interim CEO appointed.
+[2026-04-30 17:51:27] [NEWS] FOODCO expands to 15 new markets this quarter.
+[2026-04-30 17:51:57] [NEWS] FOODCO partners with major supermarket chain.
+[2026-04-30 17:52:27] [NEWS] AUTOX recalls 10,000 units — investors cautious.
+[2026-04-30 17:52:57] [NEWS] TECHCORP launches next-gen AI chip! Shares surging.
+[2026-04-30 17:53:27] [NEWS] FOODCO partners with major supermarket chain.
+[2026-04-30 17:53:57] [NEWS] TECHCORP faces regulatory scrutiny over data practices.
+[2026-04-30 17:54:27] [NEWS] AUTOX recalls 10,000 units — investors cautious.
+[2026-04-30 17:54:57] [NEWS] FOODCO partners with major supermarket chain.
+[2026-04-30 17:55:27] [NEWS] FOODCO expands to 15 new markets this quarter.
+[2026-04-30 17:55:57] [NEWS] AUTOX wins government EV subsidy contract.
+[2026-04-30 17:56:27] [NEWS] FOODCO partners with major supermarket chain.
+[2026-04-30 17:56:57] [NEWS] FOODCO expands to 15 new markets this quarter.
+[2026-04-30 17:57:27] [NEWS] FOODCO expands to 15 new markets this quarter.
+[2026-04-30 17:57:57] [NEWS] TECHCORP CEO steps down. Interim CEO appointed.
+[2026-04-30 17:58:27] [NEWS] AUTOX recalls 10,000 units — investors cautious.
+[2026-04-30 17:58:57] [NEWS] Global interest rates hold steady — markets stable.
+[2026-04-30 17:59:27] [NEWS] TECHCORP faces regulatory scrutiny over data practices.
+[2026-04-30 17:59:57] [NEWS] AUTOX unveils new electric vehicle lineup.
+[2026-04-30 18:00:27] [NEWS] AUTOX recalls 10,000 units — investors cautious.
+[2026-04-30 18:00:57] [NEWS] AUTOX wins government EV subsidy contract.
+[2026-04-30 18:01:27] [NEWS] FOODCO partners with major supermarket chain.
+[2026-04-30 18:01:57] [NEWS] FOODCO expands to 15 new markets this quarter.
+[2026-04-30 18:02:27] [NEWS] AUTOX wins government EV subsidy contract.
+[2026-04-30 18:02:57] [NEWS] TECHCORP CEO steps down. Interim CEO appointed.
+[2026-04-30 18:03:27] [NEWS] TECHCORP CEO steps down. Interim CEO appointed.
+[2026-04-30 18:03:57] [NEWS] Global interest rates hold steady — markets stable.
+[2026-04-30 18:04:27] [NEWS] TECHCORP CEO steps down. Interim CEO appointed.
+[2026-04-30 18:04:57] [NEWS] TECHCORP CEO steps down. Interim CEO appointed.
+[2026-04-30 18:05:27] [NEWS] FOODCO partners with major supermarket chain.
+[2026-04-30 18:05:57] [NEWS] AUTOX wins government EV subsidy contract.
+[2026-04-30 18:06:27] [NEWS] FOODCO partners with major supermarket chain.
+[2026-04-30 18:06:57] [NEWS] TECHCORP CEO steps down. Interim CEO appointed.
+[2026-04-30 18:07:27] [NEWS] FOODCO partners with major supermarket chain.
+[2026-04-30 18:07:57] [NEWS] TECHCORP faces regulatory scrutiny over data practices.
+[2026-04-30 18:08:27] [NEWS] FOODCO partners with major supermarket chain.
+[2026-04-30 18:24:48] [NEWS] FOODCO reports bumper harvest season. Analysts bullish.
+[2026-04-30 18:59:28] [NEWS] FOODCO reports bumper harvest season. Analysts bullish.
+[2026-04-30 19:22:34] [NEWS] TECHCORP faces regulatory scrutiny over data practices.
+[2026-04-30 19:23:04] [NEWS] AUTOX recalls 10,000 units — investors cautious.
+[2026-04-30 19:23:34] [NEWS] TECHCORP faces regulatory scrutiny over data practices.
+[2026-04-30 19:24:04] [NEWS] TECHCORP faces regulatory scrutiny over data practices.
+[2026-04-30 19:24:34] [NEWS] FOODCO reports bumper harvest season. Analysts bullish.
+[2026-04-30 19:25:04] [NEWS] TECHCORP launches next-gen AI chip! Shares surging.
+[2026-04-30 19:25:34] [NEWS] Global interest rates hold steady — markets stable.
+[2026-04-30 19:26:04] [NEWS] AUTOX recalls 10,000 units — investors cautious.
+[2026-04-30 19:26:34] [NEWS] AUTOX recalls 10,000 units — investors cautious.
+[2026-04-30 19:27:04] [NEWS] AUTOX recalls 10,000 units — investors cautious.
+[2026-04-30 19:27:34] [NEWS] TECHCORP launches next-gen AI chip! Shares surging.
+[2026-04-30 19:28:04] [NEWS] FOODCO reports bumper harvest season. Analysts bullish.
+[2026-04-30 19:28:34] [NEWS] FOODCO expands to 15 new markets this quarter.
+[2026-04-30 19:29:04] [NEWS] TECHCORP CEO steps down. Interim CEO appointed.
+[2026-04-30 19:29:34] [NEWS] Global interest rates hold steady — markets stable.
+[2026-04-30 19:30:04] [NEWS] AUTOX wins government EV subsidy contract.
+[2026-04-30 19:30:34] [NEWS] TECHCORP CEO steps down. Interim CEO appointed.
+[2026-04-30 19:31:04] [NEWS] AUTOX recalls 10,000 units — investors cautious.
+[2026-04-30 19:31:34] [NEWS] TECHCORP CEO steps down. Interim CEO appointed.
+[2026-04-30 19:32:04] [NEWS] FOODCO expands to 15 new markets this quarter.
+[2026-04-30 19:32:34] [NEWS] Global interest rates hold steady — markets stable.
+[2026-04-30 19:33:04] [NEWS] Global interest rates hold steady — markets stable.
+[2026-04-30 19:33:34] [NEWS] TECHCORP CEO steps down. Interim CEO appointed.
+[2026-04-30 19:34:04] [NEWS] TECHCORP faces regulatory scrutiny over data practices.
+[2026-04-30 19:34:34] [NEWS] FOODCO expands to 15 new markets this quarter.
+[2026-04-30 19:35:04] [NEWS] AUTOX wins government EV subsidy contract.
+[2026-04-30 19:35:34] [NEWS] AUTOX wins government EV subsidy contract.
+[2026-04-30 19:36:04] [NEWS] FOODCO expands to 15 new markets this quarter.
+[2026-04-30 19:36:34] [NEWS] Global interest rates hold steady — markets stable.
+[2026-04-30 19:37:04] [NEWS] FOODCO partners with major supermarket chain.
+[2026-04-30 19:37:34] [NEWS] AUTOX unveils new electric vehicle lineup.
+[2026-04-30 19:38:04] [NEWS] FOODCO expands to 15 new markets this quarter.
+[2026-04-30 19:38:34] [NEWS] AUTOX wins government EV subsidy contract.
+[2026-04-30 19:39:04] [NEWS] AUTOX wins government EV subsidy contract.
+[2026-04-30 19:39:34] [NEWS] TECHCORP launches next-gen AI chip! Shares surging.
+[2026-04-30 19:40:04] [NEWS] AUTOX unveils new electric vehicle lineup.
+[2026-04-30 19:40:34] [NEWS] FOODCO partners with major supermarket chain.
+[2026-04-30 19:41:04] [NEWS] AUTOX unveils new electric vehicle lineup.
+[2026-04-30 19:41:34] [NEWS] AUTOX unveils new electric vehicle lineup.
+[2026-04-30 19:42:04] [NEWS] TECHCORP CEO steps down. Interim CEO appointed.
+[2026-04-30 19:42:34] [NEWS] AUTOX unveils new electric vehicle lineup.
+[2026-04-30 19:43:04] [NEWS] AUTOX unveils new electric vehicle lineup.
+[2026-04-30 19:43:34] [NEWS] TECHCORP CEO steps down. Interim CEO appointed.
+[2026-04-30 19:44:04] [NEWS] FOODCO reports bumper harvest season. Analysts bullish.
+[2026-04-30 19:44:34] [NEWS] Global interest rates hold steady — markets stable.
+[2026-04-30 19:45:04] [NEWS] AUTOX wins government EV subsidy contract.
+[2026-04-30 19:45:34] [NEWS] Global interest rates hold steady — markets stable.
+[2026-04-30 19:46:04] [NEWS] TECHCORP faces regulatory scrutiny over data practices.
+[2026-04-30 19:46:34] [NEWS] TECHCORP faces regulatory scrutiny over data practices.
+[2026-04-30 19:47:04] [NEWS] AUTOX wins government EV subsidy contract.
+[2026-04-30 19:47:34] [NEWS] FOODCO partners with major supermarket chain.
+[2026-04-30 19:48:04] [NEWS] TECHCORP launches next-gen AI chip! Shares surging.
+[2026-04-30 19:48:34] [NEWS] TECHCORP faces regulatory scrutiny over data practices.
+[2026-04-30 19:49:04] [NEWS] FOODCO reports bumper harvest season. Analysts bullish.
+[2026-04-30 19:49:34] [NEWS] FOODCO reports bumper harvest season. Analysts bullish.
+[2026-04-30 19:50:04] [NEWS] Global interest rates hold steady — markets stable.
+[2026-04-30 19:50:34] [NEWS] AUTOX unveils new electric vehicle lineup.

@@ -1,0 +1,5 @@
+admin admin123 admin 100000.00
+alice pass trader 5.00
+bob pass trader 13435.00
+carol pass trader 10000.00
+guest guest viewer 0.00
